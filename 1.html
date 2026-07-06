@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harmoni Navbar</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        body {
+            background: #f5f5f5;
+        }
+        nav {
+            background: #000;
+            height: 70px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 40px;
+            border-bottom: 3px solid blue;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+        .logo-icon {
+            font-size: 30px;
+            color: orange;
+            margin-right: 10px;
+        }
+        .logo-text h2 {
+            font-size: 24px;
+            letter-spacing: 2px;
+            color: #444;
+        }
+        .logo-text p {
+            color: gold;
+            font-size: 11px;
+            letter-spacing: 2px;
+        }
+        .menu {
+            list-style: none;
+            display: flex;
+            gap: 35px;
+        }
+        .menu li a {
+            text-decoration: none;
+            color: white;
+            font-size: 14px;
+            transition: .3s;
+        }
+        .menu li a:hover {
+            color: orange;
+        }
+        .user {
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+        .user img {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            margin-right: 10px;
+            border: 2px solid white;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <nav>
+
+        <div class="logo">
+            <div class="logo-icon">🎤</div>
+
+            <div class="logo-text">
+                <h2>MONSTER</h2>
+                <p>EVENT MANAGEMENT</p>
+            </div>
+        </div>
+
+        <ul class="menu">
+            <li><a href="#">HOME</a></li>
+            <li><a href="#">ABOUT</a></li>
+            <li><a href="#">EVENTS</a></li>
+            <li><a href="#">GALLERY</a></li>
+            <li><a href="#">CONTACT</a></li>
+        </ul>
+
+        <div class="user">
+            <img src="1.webp" alt="User">
+            <span>spark user</span>
+        </div>
+
+    </nav>
+
+</body>
+
+</html>

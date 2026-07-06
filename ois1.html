@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaTech Landing Page</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f4f7fb;
+        }
+
+        nav {
+            position: sticky;
+            top: 0;
+            background: #0f172a;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 8%;
+            z-index: 1000;
+        }
+
+        .logo {
+            color: white;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 17px;
+            transition: .3s;
+        }
+
+        nav ul li a:hover {
+            color: #38bdf8;
+        }
+
+
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 80px 8%;
+            background: linear-gradient(135deg, #0ea5e9, #2563eb);
+            color: white;
+            flex-wrap: wrap;
+        }
+
+        .hero-text {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .hero-text h1 {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        .hero-text p {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+        .hero-text button {
+            padding: 15px 35px;
+            border: none;
+            background: white;
+            color: #2563eb;
+            font-size: 18px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: .3s;
+        }
+
+        .hero-text button:hover {
+            background: #0f172a;
+            color: white;
+        }
+
+        .hero img {
+            width: 450px;
+            max-width: 100%;
+        }
+
+
+        section {
+            padding: 70px 8%;
+        }
+
+        section h2 {
+            text-align: center;
+            font-size: 38px;
+            margin-bottom: 40px;
+            color: #0f172a;
+        }
+
+        .feature-container {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .card {
+            background: white;
+            width: 300px;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, .1);
+            transition: .3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card h3 {
+            margin: 15px 0;
+            color: #2563eb;
+        }
+
+        .about {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .about img {
+            width: 450px;
+            max-width: 100%;
+            border-radius: 12px;
+        }
+
+        .about-text {
+            flex: 1;
+        }
+
+        .about-text h3 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .about-text p {
+            font-size: 18px;
+        }
+
+
+        .testimonials {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .review {
+            width: 320px;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 12px rgba(0, 0, 0, .1);
+        }
+
+        .review h4 {
+            color: #2563eb;
+            margin-top: 15px;
+        }
+
+        footer {
+            background: #0f172a;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        footer a {
+            color: #38bdf8;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        @media(max-width:768px) {
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                flex-direction: column;
+                text-align: center;
+                gap: 12px;
+            }
+
+            .hero {
+                text-align: center;
+            }
+
+            .hero-text h1 {
+                font-size: 36px;
+            }
+
+            .hero-text p {
+                font-size: 18px;
+            }
+
+            .about {
+                text-align: center;
+            }
+
+        }
+    </style>
+
+</head>
+
+<body>
+    <nav>
+
+        <div class="logo">NovaTech</div>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </nav>
+    <div class="hero">
+
+        <div class="hero-text">
+
+            <h1>Build Your Future with NovaTech</h1>
+
+            <p>Modern digital solutions that help businesses grow faster and smarter.</p>
+
+            <button>Get Started</button>
+
+        </div>
+
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=700" alt="Technology">
+
+    </div>
+    <section id="features">
+
+        <h2>Our Features</h2>
+
+        <div class="feature-container">
+
+            <div class="card">
+                <h3>Fast Performance</h3>
+                <p>Optimized solutions that deliver lightning-fast performance for your projects.</p>
+            </div>
+
+            <div class="card">
+                <h3>Modern Design</h3>
+                <p>Beautiful interfaces with clean layouts and responsive user experiences.</p>
+            </div>
+
+            <div class="card">
+                <h3>24/7 Support</h3>
+                <p>Dedicated customer support available whenever you need assistance.</p>
+            </div>
+
+        </div>
+
+    </section>
+    <section id="about">
+
+        <h2>About Us</h2>
+
+        <div class="about">
+
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=700" alt="Team">
+
+            <div class="about-text">
+
+                <h3>We Create Digital Experiences</h3>
+
+                <p>
+                    NovaTech is committed to delivering innovative web solutions for startups,
+                    students, and businesses. Our mission is to build responsive, beautiful,
+                    and user-friendly websites using the latest web technologies.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+    <section>
+
+        <h2>Testimonials</h2>
+
+        <div class="testimonials">
+
+            <div class="review">
+
+                <p>
+                    "NovaTech completely transformed our online presence. The website looks
+                    professional and performs amazingly."
+                </p>
+
+                <h4>- Rahul Sharma</h4>
+
+            </div>
+
+            <div class="review">
+
+                <p>
+                    "The responsive design works perfectly on every device. Highly recommended!"
+                </p>
+
+                <h4>- Priya Patel</h4>
+
+            </div>
+
+            <div class="review">
+
+                <p>
+                    "Excellent service, beautiful design, and outstanding support throughout the project."
+                </p>
+
+                <h4>- Aman Verma</h4>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer id="contact">
+
+        <h3>NovaTech</h3>
+
+        <p>Email: info@novatech.com</p>
+
+        <p>
+            <a href="#">Facebook</a> |
+            <a href="#">Instagram</a> |
+            <a href="#">LinkedIn</a>
+        </p>
+
+        <p>© 2026 NovaTech. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+
+</html>
